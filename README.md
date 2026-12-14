@@ -245,10 +245,6 @@ This project is licensed under the MIT License. For more details, see the [LICEN
 ## :heart: Contact Me
 
 - Made by Romani – an AI Engineer and Backend Developer. Feel free to reach out for collaborations, questions, or new projects!
-You can contact me via email:
-  <a href="mailto:email-removed">
-    email-removed
-  </a>
 
 - You can also find me on:
 <div align="center">
@@ -257,9 +253,6 @@ You can contact me via email:
   </a>
   <a href="https://x.com/RomaniNasrat" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  />
-  </a>
-  <a href="email-removed" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
   </a>
   <a href="https://t.me/romanyn36" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/telegram/default.svg" width="52" height="40" alt="telegram logo"  />

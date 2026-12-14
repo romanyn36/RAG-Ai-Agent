@@ -761,7 +761,6 @@ const Developer = ({ show, onHide }) => {
                   <div className="developer-bio">
                     <p><strong>Romani Nasrat</strong> – AI Engineer and Backend Developer</p>
                     <p>Feel free to reach out for collaborations, questions, or new projects!</p>
-                    <p>Email: <a href="mailto:email-removed">email-removed</a></p>
                   </div>
                   <div className="social-icons-container">
                     <h6 className="social-title">Connect with me</h6>
